@@ -7,7 +7,6 @@
     --line: #e3e8f1;
     --blue: #4263eb;
     --blue-dark: #304cc4;
-    --mint: #d7f5e8;
     --navy: #101b34;
 }
 
@@ -185,7 +184,7 @@ h1 span {
 }
 
 .hero-note {
-    color: #78839a;
+    color: var(--muted);
     font-size: 0.82rem;
     margin: 16px 0 0;
 }

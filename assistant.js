@@ -12,7 +12,7 @@ const answers = [
         text: "A commit is a saved snapshot of your changes. Stage a specific file with `git add <file>`, then save it with `git commit -m \"Describe the change\"`."
     },
     {
-        matches: /\bmerge|merging\b/i,
+        matches: /\b(?:merge|merging)\b/i,
         text: "Merging brings changes from one branch into another. Switch to the branch that should receive the changes, then run `git merge other-branch`."
     },
     {
