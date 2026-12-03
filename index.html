@@ -3,50 +3,115 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Git Learning Project for after merge  </title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            margin-top: 100px;
-            background-color: #f4f4f4;
-        }
-
-        h1 {
-            color: #333;
-        }
-
-        p {
-            color: #666;
-            font-size: 18px;
-        }
-
-        button {
-            padding: 10px 20px;
-            background-color: #2ea44f;
-            color: white;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-        }
-
-        button:hover {
-            background-color: #22863a;
-        }
-    </style>
+    <meta name="description" content="A friendly place to learn Git and practice common workflows.">
+    <title>Git Better - Learn Git with confidence</title>
+    <link rel="stylesheet" href="site.css">
+    <script src="assistant.js" defer></script>
 </head>
 <body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Git Better home">
+            <span class="brand-mark" aria-hidden="true">g</span>
+            <span>Git Better</span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="#learn">What you'll learn</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
 
-    <h1>Welcome to My GitHub Repository</h1>
-    <p>This is my first Git and GitHub project.</p>
+    <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">A calmer way to learn Git</p>
+                <h1>Build confidence, <span>one command at a time.</span></h1>
+                <p class="hero-description">Understand branches, commits, and collaboration with clear explanations and a little hands-on practice.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#assistant">Ask the learning assistant</a>
+                    <a class="button button-secondary" href="#learn">Explore topics</a>
+                </div>
+                <p class="hero-note">Made for beginners. No setup or account needed.</p>
+            </div>
 
-    <button onclick="showMessage()">Click Me</button>
+            <aside class="terminal-card" aria-label="Example Git command">
+                <div class="terminal-top">
+                    <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span>your-project</span>
+                </div>
+                <div class="terminal-body">
+                    <p><span class="terminal-prompt">$</span> git status</p>
+                    <p class="terminal-output">On branch main<br>working tree clean</p>
+                    <p><span class="terminal-prompt">$</span> git switch -c feature/ai</p>
+                    <p class="terminal-success">Switched to a new branch</p>
+                </div>
+                <div class="terminal-caption"><span class="status-dot"></span> Small steps make strong workflows.</div>
+            </aside>
+        </section>
 
-    <script>
-        function showMessage() {
-            alert("Hello Promis! Git & GitHub are working successfully 🚀");
-        }
-    </script>
+        <section class="learning-section" id="learn">
+            <div class="section-heading">
+                <p class="eyebrow">The essentials</p>
+                <h2>Git concepts, made practical.</h2>
+                <p>Start with the building blocks you’ll use in almost every project.</p>
+            </div>
+            <div class="topic-grid">
+                <article class="topic-card">
+                    <span class="topic-number">01</span>
+                    <h3>Branches</h3>
+                    <p>Try new ideas in a separate line of work without changing your main branch.</p>
+                    <code>git switch -c my-feature</code>
+                </article>
+                <article class="topic-card">
+                    <span class="topic-number">02</span>
+                    <h3>Commits</h3>
+                    <p>Save a clear snapshot of your progress so you can understand and revisit it later.</p>
+                    <code>git commit -m "Add a feature"</code>
+                </article>
+                <article class="topic-card">
+                    <span class="topic-number">03</span>
+                    <h3>Collaboration</h3>
+                    <p>Share your work with a remote repository and bring in updates from your team.</p>
+                    <code>git push origin my-feature</code>
+                </article>
+            </div>
+        </section>
 
+        <section class="assistant-section" id="assistant">
+            <div class="assistant-intro">
+                <p class="eyebrow">Practice as you go</p>
+                <h2>Not sure what a command does?</h2>
+                <p>Ask a Git question or choose a prompt. This is a static demo with prepared answers; it does not connect to an AI service or send your message anywhere.</p>
+                <div class="demo-label"><span aria-hidden="true">i</span> Offline learning demo</div>
+            </div>
+            <div class="assistant-panel">
+                <div class="assistant-panel-heading">
+                    <span class="assistant-avatar" aria-hidden="true">G</span>
+                    <div><strong>Git learning assistant</strong><span>Prepared answers · No API</span></div>
+                </div>
+                <div class="conversation" id="conversation" role="log" aria-live="polite" aria-relevant="additions">
+                    <div class="message assistant-message">
+                        <p>Hi! I can explain a few common Git basics. Try asking about branches, commits, merging, pushing, or pulling.</p>
+                    </div>
+                </div>
+                <div class="suggestion-list" aria-label="Suggested questions">
+                    <button class="suggestion" type="button" data-prompt="What is a branch?">What is a branch?</button>
+                    <button class="suggestion" type="button" data-prompt="How do I save a commit?">How do I save a commit?</button>
+                    <button class="suggestion" type="button" data-prompt="What does git pull do?">What does git pull do?</button>
+                </div>
+                <form class="question-form" id="assistant-form">
+                    <label class="visually-hidden" for="question">Ask a Git question</label>
+                    <input id="question" name="question" type="text" maxlength="240" placeholder="Ask a Git question..." autocomplete="off" required>
+                    <button class="button button-primary" type="submit">Ask</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">g</span><span>Git Better</span></a>
+        <p>A small project for learning Git with confidence.</p>
+        <span>Practice locally. Learn at your pace.</span>
+    </footer>
 </body>
 </html>
