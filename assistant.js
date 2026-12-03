@@ -9,7 +9,7 @@ const answers = [
     },
     {
         matches: /\bcommit(?:s|ting)?\b/i,
-        text: "A commit is a saved snapshot of your changes. Stage the files with `git add .`, then save them with `git commit -m \"Describe the change\"`."
+        text: "A commit is a saved snapshot of your changes. Stage a specific file with `git add <file>`, then save it with `git commit -m \"Describe the change\"`."
     },
     {
         matches: /\bmerge|merging\b/i,

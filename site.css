@@ -435,6 +435,7 @@ h1 span {
     font-size: 0.86rem;
     line-height: 1.55;
     max-width: 90%;
+    overflow-wrap: anywhere;
     padding: 10px 13px;
 }
 
